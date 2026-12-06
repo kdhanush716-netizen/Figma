@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-# Date:
+# Date:04/12/26
 # AIM:
 To design, develop and deploy a web application for event registration.
 
@@ -29,6 +29,10 @@ Publish the website in the given URL.
 Figma
 
 # CODE:
+
 # OUTPUT:
+
+
+
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
